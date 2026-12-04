@@ -156,7 +156,7 @@ The notebook expects `Online_Retail.xlsx` in the **same folder** as the notebook
 
 ## Video presentation
 
-A 5-minute walkthrough of the notebook and the interactive dashboard: **[add video link here]**
+A 5-minute walkthrough of the notebook and the interactive dashboard: **https://drive.google.com/file/d/1Ss6WMuiznGA0_7L3v1T8M2IdVqiBuuzq/view?usp=sharing**
 
 ---
 
